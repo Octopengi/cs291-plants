@@ -8,5 +8,6 @@ public abstract class AbstractFlower : MonoBehaviour
     public string SpeciesName { get {return speciesName;} } //Nothing is allowed to change the species name
 
     protected abstract void DeterminePhenotypes();
+    protected abstract void DeterminePhenotype(int id, string g);
     protected abstract Gamete ProduceGametes();
 }
