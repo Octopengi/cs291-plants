@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using Newtonsoft.Json.Linq;
+using Unity.VisualScripting;
 
 public class NuBloom : AbstractFlower
 {
@@ -28,7 +29,6 @@ public class NuBloom : AbstractFlower
     //Honestly don't know why I attempted a dictionary version because it wouldn't structurally be different
     //This also reminds me that I have a lot of code clean up to do after the
     //phenotype functions are all finished
-    Dictionary<int, Chromosome[]> chromsD = new Dictionary<int, Chromosome[]>();
 
     void Awake() {
         speciesName = "NuBloom";
@@ -36,23 +36,22 @@ public class NuBloom : AbstractFlower
         //FOR STRUCTURAL CONSISTENCY + TO CUT DOWN LOOKUP TIMES
         //Always set 0:Color > 1:Height > 1:Shape > 2:Place > 3:Spots
         SetChromosome(0, "Color", "B", "W");
-        SetChromosome(1, "Height", "T", "T");
+        SetChromosome(1, "Height", "t", "t");
         SetChromosome(1, "Shape", "l", "l");
         SetChromosome(2, "Place", "A", "a");
-        SetChromosome(3, "Spots", "Y", "S");
+        SetChromosome(3, "Spots", "S", "S");
         //PrintGenes();
         DeterminePhenotypes();
     }
-
+    //This function handles getting every phenotype determined
     protected override void DeterminePhenotypes() {
-        //DetermineColor();
         DeterminePhenotype(2, "Place");
         DeterminePhenotype(1, "Height");
         DeterminePhenotype(1, "Shape");
         DeterminePhenotype(0, "Color");
         DeterminePhenotype(3, "Spots");
     }
-
+    //This function determines exactly one phenotype based on arguments
     protected override void DeterminePhenotype(int id, string g)
     {
         string a1 = chroms[id, 0].GetGene(g).Allele;
@@ -73,48 +72,11 @@ public class NuBloom : AbstractFlower
             case "Height": DetermineHeight(a1, a2, r); break;
         }
     }
-
+    //YET TO IMPLEMENT
     protected override Gamete ProduceGametes() {
         throw new System.NotImplementedException();
     }
-    //NuBloom's function for determining what color should be used for the phenotype
-    void DetermineColor() {
-        Color c = new Color(0,0,0,0);
-        //Color should always be on Chromosome 0 for NuBloom
-        string a1 = chroms[0, 0].GetGene("Color").Allele; //References chromosome 0, to reference gene 0 of the chromosome, to get one of the alleles held by the chromosome
-        string a2 = chroms[0, 1].GetGene("Color").Allele; //References chromosome 0, to reference gene 1 of the chromosome, to get the other alleles held by the chromosome
-
-        var json = Resources.Load<TextAsset>(speciesName + "_Color");
-        var data = JObject.Parse(json.text);
-        var a1id = (int)data["Color"][a1]; var a2id = (int)data["Color"][a2];
-
-        string r = data["Relation"][a1id][a2id].ToString();
-
-        if (r.Equals("IncDom")) {
-            c = new Color();
-            switch (a1) {
-                case "R": c += nbRed; break;
-                case "W": c += nbWhite; break;
-                case "B": c += nbBlue; break;
-            }
-            switch (a2) {
-                case "R": c += nbRed; break;
-                case "W": c += nbWhite; break;
-                case "B": c += nbBlue; break;
-            }
-            c /= 2.0f;
-        }
-
-        foreach (GameObject f in flowers) {
-            var t = f.transform.Find("Fill");
-            if (t != null)
-            {
-                var s = t.gameObject.GetComponent<SpriteRenderer>();
-                s.color = c;
-            }
-        }
-    }
-
+    
     void DetermineColor(string a1, string a2, string r) {
         Color c = new Color(0,0,0,0);
 
@@ -134,7 +96,7 @@ public class NuBloom : AbstractFlower
         }
 
         foreach (GameObject f in flowers) {
-            if (!f.activeInHierarchy) return;
+            if (!f.activeInHierarchy) continue;
             var t = f.transform.Find("Fill");
             if (t != null)
             {
@@ -144,44 +106,13 @@ public class NuBloom : AbstractFlower
         }
     }
 
-    void DetermineSpots()
-    {
-        //Spots should always be on chromosome 3 for NuBloom
-        string a1 = chroms[3, 0].GetGene("Spots").Allele;
-        string a2 = chroms[3, 1].GetGene("Spots").Allele;
-
-        var json = Resources.Load<TextAsset>(speciesName + "_Spots");
-        var data = JObject.Parse(json.text);
-        var a1id = (int)data["Spots"][a1]; var a2id = (int)data["Spots"][a2];
-
-        string r = data["Relation"][a1id][a2id].ToString();
-
-        if (r.Equals("Codom"))
-        {
-            if (a1.Equals("Y") || a2.Equals("Y"))
-            {
-                foreach (GameObject f in flowers)
-                {
-                    var ySpots = f.transform.Find("YellowSpots"); ySpots.gameObject.SetActive(true);
-                }
-            }
-            if (a1.Equals("R") || a2.Equals("R"))
-            {
-                foreach (GameObject f in flowers)
-                {
-                    var rSpots = f.transform.Find("RedSpots"); rSpots.gameObject.SetActive(true);
-                }
-            }
-        } 
-    }
-
     void DetermineSpots(string a1, string a2, string r)
     {
         if (r.Equals("Codom"))
         {
             foreach (GameObject f in flowers)
             {
-                if (!f.activeInHierarchy) return;
+                if (!f.activeInHierarchy) continue;
                 var ySpots = f.transform.Find("YellowSpots"); ySpots.gameObject.SetActive(false);
                 var rSpots = f.transform.Find("RedSpots"); rSpots.gameObject.SetActive(false);
 
@@ -190,14 +121,56 @@ public class NuBloom : AbstractFlower
             }
         }
     }
-    //YET TO IMPLEMENT
-    //Instead of having one object that's set up for the short stem and one that's set up for the long stem,
-    //Only the one object will be needed (The long stem one since that's what's currently wired up)
-    //This function will select the corresponding stem sprite, and then change the position / scale / rotation
-    //Of the objects for the flowers and leaves
+    
     void DetermineHeight(string a1, string a2, string r)
     {
-        
+        if (r.Equals("Dom") || (r.Equals("Rec") && a2.Equals("T")))
+        {
+            stem.GetComponent<SpriteRenderer>().sprite = stemSpr[0];
+            //HEAD FLOWER
+            flowers[0].transform.position = new Vector3(0.084f, 1.321f, 0);
+            flowers[0].transform.localScale = new Vector3(0.75f, 0.75f, 0.75f);
+            //STEM TOP FLOWER
+            flowers[1].transform.position = new Vector3(-0.575f, 0.384f, 0);
+            flowers[1].transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
+            //STEM MIDDLE FLOWER
+            flowers[2].transform.position = new Vector3(-0.017f, -0.571f, 0);
+            flowers[2].transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
+            //STEM BOTTOM FLOWER
+            flowers[2].transform.position = new Vector3(-0.017f, -0.571f, 0);
+            flowers[2].transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
+            //STEM TOP LEAF
+            leaves[0].transform.position = new Vector3(-0.213f, -0.029f, 0);
+            leaves[0].transform.localScale = new Vector3(1, 1, 1);
+            //STEM MIDDLE LEAF
+            leaves[1].transform.position = new Vector3(-0.407f, -0.987f, 0);
+            leaves[1].transform.localScale = new Vector3(1, 1, 1);
+            //STEM BOTTOM LEAF
+            leaves[2].transform.position = new Vector3(-0.029f, -1.944f, 0);
+            leaves[2].transform.localScale = new Vector3(1, 1, 1);
+        } else
+        {
+            stem.GetComponent<SpriteRenderer>().sprite = stemSpr[1];
+            //HEAD FLOWER
+            flowers[0].transform.position = new Vector3(0.078f, -0.048f, 0);
+            flowers[0].transform.localScale = new Vector3(0.65f, 0.65f, 0.65f);
+            //STEM TOP FLOWER
+            flowers[1].transform.position = new Vector3(-0.456f, -0.697f, 0);
+            flowers[1].transform.localScale = new Vector3(0.45f, 0.45f, 0.45f);
+            //STEM MIDDLE FLOWER
+            flowers[2].transform.position = new Vector3(0.021f, -1.558f, 0);
+            flowers[2].transform.localScale = new Vector3(0.3f, 0.3f, 0.3f);
+            //STEM BOTTOM FLOWER
+            flowers[3].SetActive(false);
+            //STEM TOP LEAF
+            leaves[0].transform.position = new Vector3(-0.162f, -1.28f, 0);
+            leaves[0].transform.localScale = new Vector3(0.75f, 0.75f, 0.75f);
+            //STEM MIDDLE LEAF
+            leaves[1].transform.position = new Vector3(-0.2f, -1.94f, 0);
+            leaves[1].transform.localScale = new Vector3(0.75f, 0.75f, 0.75f);
+            //STEM BOTTOM LEAF
+            leaves[2].SetActive(false);
+        }
     }
 
     void DetermineShape(string a1, string a2, string r)
@@ -206,12 +179,14 @@ public class NuBloom : AbstractFlower
         {
             for (int i = 0; i < leaves.Length; i++)
             {
+                if (!leaves[i].activeInHierarchy) continue;
                 leaves[i].gameObject.GetComponent<SpriteRenderer>().sprite = leafSpr[0];
             }
         } else
         {
             for (int i = 0; i < leaves.Length; i++)
             {
+                if (!leaves[i].activeInHierarchy) continue;
                 leaves[i].gameObject.GetComponent<SpriteRenderer>().sprite = leafSpr[1];
             }
         }
@@ -271,25 +246,5 @@ public class NuBloom : AbstractFlower
             line += "\n";
         }
         Debug.Log(line);
-    }
-    //Setting chromosomes using the dictionary approach
-    void SetChromosomeD(int id, string gen, string a1, string a2)
-    {
-        if (id > totalChroms-1) { Debug.Log("TRIED SETTING CHROMOSOME ID OUT OF RANGE"); return; }
-        if (!chromsD.ContainsKey(id))
-        {
-            chromsD.Add(id, new Chromosome[2]);
-        }
-        if (chromsD[id][0] == null || chromsD[id][1] == null)
-        {
-            for (int i = 0; i < 2; i++)
-            {
-                var c = new Chromosome();
-                c.SetID(id);
-                chromsD[id][i] = c;
-            }
-        }
-        chromsD[id][0].SetGene(gen, a1);
-        chromsD[id][1].SetGene(gen, a2);
     }
 }

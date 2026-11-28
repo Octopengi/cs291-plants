@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 662828a9b4cf57441931606f23861fe0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6624210261162377090
+    second: flower_dots_red_0
+  - first:
+      213: -5690743589340846285
+    second: flower_dots_red_1
+  - first:
+      213: -6599774743860356841
+    second: flower_dots_red_2
+  - first:
+      213: -8427830434074476859
+    second: flower_dots_red_3
+  - first:
+      213: 5086092268453954848
+    second: flower_dots_red_4
+  - first:
+      213: 7173653362262736829
+    second: flower_dots_red_5
+  - first:
+      213: 2433101624581239819
+    second: flower_dots_red_6
+  - first:
+      213: -4564613216719128210
+    second: flower_dots_red_7
+  - first:
+      213: 2121244961848589144
+    second: flower_dots_red_8
+  - first:
+      213: 5348231005032354962
+    second: flower_dots_red_9
+  - first:
+      213: -9223083759983639115
+    second: flower_dots_red_10
+  - first:
+      213: 1702369941593990893
+    second: flower_dots_red_11
+  - first:
+      213: 5699614666557291745
+    second: flower_dots_red_12
+  - first:
+      213: -2038046790864359207
+    second: flower_dots_red_13
+  - first:
+      213: -2374697223317167264
+    second: flower_dots_red_14
+  - first:
+      213: -6080241067543241669
+    second: flower_dots_red_15
+  - first:
+      213: 7290099957160892115
+    second: flower_dots_red_16
+  - first:
+      213: 5246193576225492744
+    second: flower_dots_red_17
+  - first:
+      213: -731127611782810846
+    second: flower_dots_red_18
+  - first:
+      213: 5255892427116145523
+    second: flower_dots_red_19
+  - first:
+      213: -2038341236575449559
+    second: flower_dots_red_20
+  - first:
+      213: -3923412885612570433
+    second: flower_dots_red_21
+  - first:
+      213: 3835119775076046611
+    second: flower_dots_red_22
+  - first:
+      213: -548944940272096708
+    second: flower_dots_red_23
+  - first:
+      213: 4884612540360074517
+    second: flower_dots_red_24
+  - first:
+      213: 3878093189408632035
+    second: flower_dots_red_25
+  - first:
+      213: -1282248578433973296
+    second: flower_dots_red_26
+  - first:
+      213: -6982578172110958848
+    second: flower_dots_red_27
+  - first:
+      213: -6402894093412854242
+    second: flower_dots_red_28
+  - first:
+      213: -9070296911794929442
+    second: flower_dots_red_29
+  - first:
+      213: 4688848287098182008
+    second: flower_dots_red_30
+  - first:
+      213: -4621708828785620902
+    second: flower_dots_red_31
+  - first:
+      213: 9069703592492885630
+    second: flower_dots_red_32
+  - first:
+      213: 3819456104948132349
+    second: flower_dots_red_33
+  - first:
+      213: 8311831884857689419
+    second: flower_dots_red_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flower_dots_red_0
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 861
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e704be13dd31214a0800000000000000
+      internalID: -6624210261162377090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_1
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 783
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337e1893bda6601b0800000000000000
+      internalID: -5690743589340846285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_2
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 730
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719db9a66d3e864a0800000000000000
+      internalID: -6599774743860356841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_3
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 664
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ceb3cd6fd45a0b80800000000000000
+      internalID: -8427830434074476859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_4
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 634
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0250f0c88fd659640800000000000000
+      internalID: 5086092268453954848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_5
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 551
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbff47fa9bfed8360800000000000000
+      internalID: 7173653362262736829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 579
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b043793590d14c120800000000000000
+      internalID: 2433101624581239819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_7
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 580
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e693768b67c37a0c0800000000000000
+      internalID: -4564613216719128210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_8
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 503
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b7290dd0d207d10800000000000000
+      internalID: 2121244961848589144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_9
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 504
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2941faf43cbb83a40800000000000000
+      internalID: 5348231005032354962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_10
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 528
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b54080bf26010080800000000000000
+      internalID: -9223083759983639115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_11
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 512
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6230d317800a710800000000000000
+      internalID: 1702369941593990893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_12
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 454
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ecf0c46759191f40800000000000000
+      internalID: 5699614666557291745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_13
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 463
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0b7e2ed3767b3e0800000000000000
+      internalID: -2038046790864359207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_14
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 464
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063e21305716b0fd0800000000000000
+      internalID: -2374697223317167264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_15
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 401
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cd75ca6f4ae9ba0800000000000000
+      internalID: -6080241067543241669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_16
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 408
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d65aa35943ab2560800000000000000
+      internalID: 7290099957160892115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_17
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 429
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f4bd513493ec840800000000000000
+      internalID: 5246193576225492744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_18
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 397
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223b43e8f438ad5f0800000000000000
+      internalID: -731127611782810846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_19
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 371
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b6ce7c05ea0f840800000000000000
+      internalID: 5255892427116145523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_20
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 363
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ec3e6e17b56b3e0800000000000000
+      internalID: -2038341236575449559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_21
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 329
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb85fd584cc3d89c0800000000000000
+      internalID: -3923412885612570433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_22
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 303
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317db78bd15193530800000000000000
+      internalID: 3835119775076046611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_23
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 304
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a65d93c71c168f0800000000000000
+      internalID: -548944940272096708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_24
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 311
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515a495c931a9c340800000000000000
+      internalID: 4884612540360074517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_25
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 290
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec20907531c1d530800000000000000
+      internalID: 3878093189408632035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_26
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 243
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d381b826b9843ee0800000000000000
+      internalID: -1282248578433973296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_27
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 256
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f0ee2d526e81f90800000000000000
+      internalID: -6982578172110958848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_28
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 237
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e161eabfeb95427a0800000000000000
+      internalID: -6402894093412854242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_29
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 207
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed00425e305df1280800000000000000
+      internalID: -9070296911794929442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_30
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 221
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8799f2eaca2221140800000000000000
+      internalID: 4688848287098182008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_31
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 151
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5842fc9e446cdfb0800000000000000
+      internalID: -4621708828785620902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_32
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 158
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e766f903d5f0edd70800000000000000
+      internalID: 9069703592492885630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_33
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 167
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df961a2571f610530800000000000000
+      internalID: 3819456104948132349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_red_34
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 116
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4545b1bf0f895370800000000000000
+      internalID: 8311831884857689419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      flower_dots_red_0: -6624210261162377090
+      flower_dots_red_1: -5690743589340846285
+      flower_dots_red_10: -9223083759983639115
+      flower_dots_red_11: 1702369941593990893
+      flower_dots_red_12: 5699614666557291745
+      flower_dots_red_13: -2038046790864359207
+      flower_dots_red_14: -2374697223317167264
+      flower_dots_red_15: -6080241067543241669
+      flower_dots_red_16: 7290099957160892115
+      flower_dots_red_17: 5246193576225492744
+      flower_dots_red_18: -731127611782810846
+      flower_dots_red_19: 5255892427116145523
+      flower_dots_red_2: -6599774743860356841
+      flower_dots_red_20: -2038341236575449559
+      flower_dots_red_21: -3923412885612570433
+      flower_dots_red_22: 3835119775076046611
+      flower_dots_red_23: -548944940272096708
+      flower_dots_red_24: 4884612540360074517
+      flower_dots_red_25: 3878093189408632035
+      flower_dots_red_26: -1282248578433973296
+      flower_dots_red_27: -6982578172110958848
+      flower_dots_red_28: -6402894093412854242
+      flower_dots_red_29: -9070296911794929442
+      flower_dots_red_3: -8427830434074476859
+      flower_dots_red_30: 4688848287098182008
+      flower_dots_red_31: -4621708828785620902
+      flower_dots_red_32: 9069703592492885630
+      flower_dots_red_33: 3819456104948132349
+      flower_dots_red_34: 8311831884857689419
+      flower_dots_red_4: 5086092268453954848
+      flower_dots_red_5: 7173653362262736829
+      flower_dots_red_6: 2433101624581239819
+      flower_dots_red_7: -4564613216719128210
+      flower_dots_red_8: 2121244961848589144
+      flower_dots_red_9: 5348231005032354962
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

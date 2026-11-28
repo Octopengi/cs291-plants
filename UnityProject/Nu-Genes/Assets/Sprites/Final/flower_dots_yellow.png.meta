@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 9e3a06d541ed946459a35a068a39ed82
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5672217774607632224
+    second: flower_dots_yellow_0
+  - first:
+      213: -1083148343162274191
+    second: flower_dots_yellow_1
+  - first:
+      213: -4869710073813532757
+    second: flower_dots_yellow_2
+  - first:
+      213: 6367952426619591954
+    second: flower_dots_yellow_3
+  - first:
+      213: -1580340266839576166
+    second: flower_dots_yellow_4
+  - first:
+      213: -2996016070510007098
+    second: flower_dots_yellow_5
+  - first:
+      213: 3974949875883744097
+    second: flower_dots_yellow_6
+  - first:
+      213: 6391540901633805138
+    second: flower_dots_yellow_7
+  - first:
+      213: 511841636334053961
+    second: flower_dots_yellow_8
+  - first:
+      213: -1152825584344212177
+    second: flower_dots_yellow_9
+  - first:
+      213: 5459201402402902758
+    second: flower_dots_yellow_10
+  - first:
+      213: 1562689791551601291
+    second: flower_dots_yellow_11
+  - first:
+      213: -9116560431807909736
+    second: flower_dots_yellow_12
+  - first:
+      213: -7439812489000433613
+    second: flower_dots_yellow_13
+  - first:
+      213: 2467614248236613266
+    second: flower_dots_yellow_14
+  - first:
+      213: -205185374478855303
+    second: flower_dots_yellow_15
+  - first:
+      213: 6259817539312585266
+    second: flower_dots_yellow_16
+  - first:
+      213: -5886084797999082903
+    second: flower_dots_yellow_17
+  - first:
+      213: -3046939642699776878
+    second: flower_dots_yellow_18
+  - first:
+      213: -74214323817880104
+    second: flower_dots_yellow_19
+  - first:
+      213: 1627332370301465374
+    second: flower_dots_yellow_20
+  - first:
+      213: -6719414372707342833
+    second: flower_dots_yellow_21
+  - first:
+      213: 6594167266748768702
+    second: flower_dots_yellow_22
+  - first:
+      213: -3195986098964964854
+    second: flower_dots_yellow_23
+  - first:
+      213: -568909397380830441
+    second: flower_dots_yellow_24
+  - first:
+      213: 1180625359838393171
+    second: flower_dots_yellow_25
+  - first:
+      213: -59482219573652462
+    second: flower_dots_yellow_26
+  - first:
+      213: -8132865418072225438
+    second: flower_dots_yellow_27
+  - first:
+      213: -937375376786266108
+    second: flower_dots_yellow_28
+  - first:
+      213: -7459741702302716364
+    second: flower_dots_yellow_29
+  - first:
+      213: 1803888806842142804
+    second: flower_dots_yellow_30
+  - first:
+      213: 2001776635884888087
+    second: flower_dots_yellow_31
+  - first:
+      213: -6024257730561336667
+    second: flower_dots_yellow_32
+  - first:
+      213: -2342131563829864658
+    second: flower_dots_yellow_33
+  - first:
+      213: 8279752099708003543
+    second: flower_dots_yellow_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flower_dots_yellow_0
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 830
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8fad79cfb3841b0800000000000000
+      internalID: -5672217774607632224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_1
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 760
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e72c61252e7f0f0800000000000000
+      internalID: -1083148343162274191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_2
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 684
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baff33b1d705b6cb0800000000000000
+      internalID: -4869710073813532757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_3
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 612
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d5f3f3ef28f5850800000000000000
+      internalID: 6367952426619591954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_4
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 633
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91f7ca76e0811ae0800000000000000
+      internalID: -1580340266839576166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_5
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 552
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cca3e7e1430c66d0800000000000000
+      internalID: -2996016070510007098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_6
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 574
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b98081adbd92730800000000000000
+      internalID: 3974949875883744097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_7
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 523
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b4341169053b850800000000000000
+      internalID: 6391540901633805138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_8
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 462
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a22f2a14d6a1700800000000000000
+      internalID: 511841636334053961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 477
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d5e2d2d375000f0800000000000000
+      internalID: -1152825584344212177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_10
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 482
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e21a8b50caf2cb40800000000000000
+      internalID: 5459201402402902758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_11
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 462
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8aff8ff51acfa510800000000000000
+      internalID: 1562689791551601291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_12
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 485
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89035b0c6987b7180800000000000000
+      internalID: -9116560431807909736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_13
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 453
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3384d9585f970c890800000000000000
+      internalID: -7439812489000433613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_14
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 442
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ef5d4b51abe3220800000000000000
+      internalID: 2467614248236613266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_15
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 418
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97315113df8072df0800000000000000
+      internalID: -205185374478855303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_16
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 407
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a8c75d2e65fd650800000000000000
+      internalID: 6259817539312585266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_17
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 390
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9621071ef0d605ea0800000000000000
+      internalID: -5886084797999082903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_18
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 329
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cf2d0d98817b5d0800000000000000
+      internalID: -3046939642699776878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 357
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5e697377658fef0800000000000000
+      internalID: -74214323817880104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_20
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 333
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1330573b22759610800000000000000
+      internalID: 1627332370301465374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_21
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 338
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06ef10aa38dfb2a0800000000000000
+      internalID: -6719414372707342833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_22
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 309
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1a1141130338b50800000000000000
+      internalID: 6594167266748768702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_23
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 308
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a5b18739395a3d0800000000000000
+      internalID: -3195986098964964854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_24
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 306
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bebb3dae3da18f0800000000000000
+      internalID: -568909397380830441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_25
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 269
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3533cf1728c626010800000000000000
+      internalID: 1180625359838393171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_26
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 271
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2145cd78c3dac2ff0800000000000000
+      internalID: -59482219573652462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_27
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 238
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2690fb5fdf1422f80800000000000000
+      internalID: -8132865418072225438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_28
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 210
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408e47daf06cdf2f0800000000000000
+      internalID: -937375376786266108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_29
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 198
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e2416f17ca97890800000000000000
+      internalID: -7459741702302716364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_30
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 198
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450112aff43b80910800000000000000
+      internalID: 1803888806842142804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_31
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 140
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71068959e3db7cb10800000000000000
+      internalID: 2001776635884888087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_32
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 137
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa9d7e0389856ca0800000000000000
+      internalID: -6024257730561336667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_33
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 157
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27d0b870c31f7fd0800000000000000
+      internalID: -2342131563829864658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_dots_yellow_34
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 123
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4e36baaa697e270800000000000000
+      internalID: 8279752099708003543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      flower_dots_yellow_0: -5672217774607632224
+      flower_dots_yellow_1: -1083148343162274191
+      flower_dots_yellow_10: 5459201402402902758
+      flower_dots_yellow_11: 1562689791551601291
+      flower_dots_yellow_12: -9116560431807909736
+      flower_dots_yellow_13: -7439812489000433613
+      flower_dots_yellow_14: 2467614248236613266
+      flower_dots_yellow_15: -205185374478855303
+      flower_dots_yellow_16: 6259817539312585266
+      flower_dots_yellow_17: -5886084797999082903
+      flower_dots_yellow_18: -3046939642699776878
+      flower_dots_yellow_19: -74214323817880104
+      flower_dots_yellow_2: -4869710073813532757
+      flower_dots_yellow_20: 1627332370301465374
+      flower_dots_yellow_21: -6719414372707342833
+      flower_dots_yellow_22: 6594167266748768702
+      flower_dots_yellow_23: -3195986098964964854
+      flower_dots_yellow_24: -568909397380830441
+      flower_dots_yellow_25: 1180625359838393171
+      flower_dots_yellow_26: -59482219573652462
+      flower_dots_yellow_27: -8132865418072225438
+      flower_dots_yellow_28: -937375376786266108
+      flower_dots_yellow_29: -7459741702302716364
+      flower_dots_yellow_3: 6367952426619591954
+      flower_dots_yellow_30: 1803888806842142804
+      flower_dots_yellow_31: 2001776635884888087
+      flower_dots_yellow_32: -6024257730561336667
+      flower_dots_yellow_33: -2342131563829864658
+      flower_dots_yellow_34: 8279752099708003543
+      flower_dots_yellow_4: -1580340266839576166
+      flower_dots_yellow_5: -2996016070510007098
+      flower_dots_yellow_6: 3974949875883744097
+      flower_dots_yellow_7: 6391540901633805138
+      flower_dots_yellow_8: 511841636334053961
+      flower_dots_yellow_9: -1152825584344212177
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
