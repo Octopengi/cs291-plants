@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 36cc994482523ac4aa50238629fa2493
+guid: 427b28b1e08d3b74d9aaf473709f944a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3314597634977165295
-    second: leaf_round_0
+      213: -3695796807397135637
+    second: leaf_round 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,23 +113,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: leaf_round_0
+      name: leaf_round 1_0
       rect:
         serializedVersion: 2
-        x: 327
-        y: 24
-        width: 346
-        height: 527
+        x: 0
+        y: 0
+        width: 200
+        height: 200
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 11016d1330f2002d0800000000000000
-      internalID: -3314597634977165295
+      spriteID: bea22158264e5bcc0800000000000000
+      internalID: -3695796807397135637
       vertices: []
       indices: 
       edges: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c9dd7fd4758ccef489b3b58a2e9d5a4a
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      leaf_round_0: -3314597634977165295
+      leaf_round 1_0: -3695796807397135637
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

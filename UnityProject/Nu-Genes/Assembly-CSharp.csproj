@@ -54,6 +54,7 @@
     <Compile Include="Assets\Scripts\NuBloom.cs" />
     <Compile Include="Assets\Scripts\AbstractFlower.cs" />
     <Compile Include="Assets\Scripts\Chromosome.cs" />
+    <Compile Include="Assets\Scripts\Crossbreed.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

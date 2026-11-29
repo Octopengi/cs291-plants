@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200" viewBox="0 0 200 200">
+  <title>leaf_round.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M100 195 C118.231 188.221 129.236 175.248 133.02 156.1 C136.122 140.404 133.137 123.506 124.548 109.983 C118.354 100.23 110.63 94.278 100 90 C89.37 94.278 81.646 100.23 75.452 109.983 C66.863 123.506 63.879 140.404 66.98 156.1 C70.764 175.248 81.769 188.221 100 195 Z" fill="#7cbf3f"/>
+    <path d="M100 191 C103.8 158.667 103.8 129.2 100 102.6" fill="none" stroke="#5a9a2a" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

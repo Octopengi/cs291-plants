@@ -9,5 +9,5 @@ public abstract class AbstractFlower : MonoBehaviour
 
     protected abstract void DeterminePhenotypes();
     protected abstract void DeterminePhenotype(int id, string g);
-    protected abstract Gamete ProduceGametes();
+    protected abstract Gamete[] ProduceGametes();
 }

@@ -24,4 +24,13 @@ public class Gene
     {
         allele = a;
     }
+    //Creates a duplicate object of the gene
+    //I don't think this function will be needed, but I'll leave it just in case
+    public Gene Replicate()
+    {
+        var ng = new Gene();
+        ng.SetGenotype(genotype);
+        ng.SetAllele(allele);
+        return ng;
+    }
 }

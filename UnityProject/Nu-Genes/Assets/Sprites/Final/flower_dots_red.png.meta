@@ -218,10 +218,10 @@ TextureImporter:
       name: flower_dots_red_0
       rect:
         serializedVersion: 2
-        x: 476
-        y: 861
-        width: 28
-        height: 28
+        x: 94
+        y: 171
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -240,10 +240,10 @@ TextureImporter:
       name: flower_dots_red_1
       rect:
         serializedVersion: 2
-        x: 461
-        y: 783
-        width: 29
-        height: 29
+        x: 91
+        y: 156
+        width: 8
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -262,10 +262,10 @@ TextureImporter:
       name: flower_dots_red_2
       rect:
         serializedVersion: 2
-        x: 442
-        y: 730
-        width: 28
-        height: 29
+        x: 87
+        y: 145
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -284,10 +284,10 @@ TextureImporter:
       name: flower_dots_red_3
       rect:
         serializedVersion: 2
-        x: 551
-        y: 664
-        width: 28
-        height: 29
+        x: 89
+        y: 126
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -306,10 +306,10 @@ TextureImporter:
       name: flower_dots_red_4
       rect:
         serializedVersion: 2
-        x: 451
-        y: 634
-        width: 29
-        height: 28
+        x: 109
+        y: 132
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -328,10 +328,10 @@ TextureImporter:
       name: flower_dots_red_5
       rect:
         serializedVersion: 2
-        x: 186
-        y: 551
-        width: 28
-        height: 29
+        x: 36
+        y: 109
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -350,10 +350,10 @@ TextureImporter:
       name: flower_dots_red_6
       rect:
         serializedVersion: 2
-        x: 512
-        y: 579
-        width: 29
-        height: 29
+        x: 101
+        y: 115
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -372,10 +372,10 @@ TextureImporter:
       name: flower_dots_red_7
       rect:
         serializedVersion: 2
-        x: 819
-        y: 580
-        width: 28
-        height: 29
+        x: 163
+        y: 115
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -394,10 +394,10 @@ TextureImporter:
       name: flower_dots_red_8
       rect:
         serializedVersion: 2
-        x: 379
-        y: 503
-        width: 28
-        height: 28
+        x: 75
+        y: 99
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -416,10 +416,10 @@ TextureImporter:
       name: flower_dots_red_9
       rect:
         serializedVersion: 2
-        x: 544
-        y: 504
-        width: 29
-        height: 29
+        x: 108
+        y: 100
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -438,10 +438,10 @@ TextureImporter:
       name: flower_dots_red_10
       rect:
         serializedVersion: 2
-        x: 618
-        y: 528
-        width: 28
-        height: 29
+        x: 122
+        y: 105
+        width: 8
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -460,10 +460,10 @@ TextureImporter:
       name: flower_dots_red_11
       rect:
         serializedVersion: 2
-        x: 820
-        y: 512
-        width: 28
-        height: 28
+        x: 163
+        y: 101
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -482,10 +482,10 @@ TextureImporter:
       name: flower_dots_red_12
       rect:
         serializedVersion: 2
-        x: 286
-        y: 454
-        width: 28
-        height: 28
+        x: 56
+        y: 90
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -504,10 +504,10 @@ TextureImporter:
       name: flower_dots_red_13
       rect:
         serializedVersion: 2
-        x: 408
-        y: 463
-        width: 28
-        height: 28
+        x: 80
+        y: 91
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -526,10 +526,10 @@ TextureImporter:
       name: flower_dots_red_14
       rect:
         serializedVersion: 2
-        x: 568
-        y: 464
-        width: 29
-        height: 28
+        x: 113
+        y: 92
+        width: 7
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -548,10 +548,10 @@ TextureImporter:
       name: flower_dots_red_15
       rect:
         serializedVersion: 2
-        x: 252
-        y: 401
-        width: 29
-        height: 28
+        x: 165
+        y: 85
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -570,10 +570,10 @@ TextureImporter:
       name: flower_dots_red_16
       rect:
         serializedVersion: 2
-        x: 679
-        y: 408
-        width: 29
-        height: 28
+        x: 49
+        y: 79
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -592,10 +592,10 @@ TextureImporter:
       name: flower_dots_red_17
       rect:
         serializedVersion: 2
-        x: 832
-        y: 429
-        width: 28
-        height: 29
+        x: 69
+        y: 78
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -614,10 +614,10 @@ TextureImporter:
       name: flower_dots_red_18
       rect:
         serializedVersion: 2
-        x: 350
-        y: 397
-        width: 28
-        height: 29
+        x: 98
+        y: 73
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -636,10 +636,10 @@ TextureImporter:
       name: flower_dots_red_19
       rect:
         serializedVersion: 2
-        x: 497
-        y: 371
-        width: 29
-        height: 29
+        x: 135
+        y: 80
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -658,10 +658,10 @@ TextureImporter:
       name: flower_dots_red_20
       rect:
         serializedVersion: 2
-        x: 773
-        y: 363
-        width: 28
-        height: 28
+        x: 79
+        y: 65
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -680,10 +680,10 @@ TextureImporter:
       name: flower_dots_red_21
       rect:
         serializedVersion: 2
-        x: 402
-        y: 329
-        width: 29
-        height: 28
+        x: 153
+        y: 71
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -702,10 +702,10 @@ TextureImporter:
       name: flower_dots_red_22
       rect:
         serializedVersion: 2
-        x: 537
-        y: 303
-        width: 29
-        height: 28
+        x: 45
+        y: 57
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -724,10 +724,10 @@ TextureImporter:
       name: flower_dots_red_23
       rect:
         serializedVersion: 2
-        x: 701
-        y: 304
-        width: 29
-        height: 28
+        x: 106
+        y: 59
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -746,10 +746,10 @@ TextureImporter:
       name: flower_dots_red_24
       rect:
         serializedVersion: 2
-        x: 817
-        y: 311
-        width: 29
-        height: 28
+        x: 139
+        y: 60
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -768,10 +768,10 @@ TextureImporter:
       name: flower_dots_red_25
       rect:
         serializedVersion: 2
-        x: 233
-        y: 290
-        width: 28
-        height: 28
+        x: 162
+        y: 61
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -790,10 +790,10 @@ TextureImporter:
       name: flower_dots_red_26
       rect:
         serializedVersion: 2
-        x: 242
-        y: 243
-        width: 29
-        height: 29
+        x: 47
+        y: 48
+        width: 8
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -812,10 +812,10 @@ TextureImporter:
       name: flower_dots_red_27
       rect:
         serializedVersion: 2
-        x: 426
-        y: 256
-        width: 28
-        height: 28
+        x: 84
+        y: 50
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -834,10 +834,10 @@ TextureImporter:
       name: flower_dots_red_28
       rect:
         serializedVersion: 2
-        x: 778
-        y: 237
-        width: 29
-        height: 28
+        x: 118
+        y: 43
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -856,10 +856,10 @@ TextureImporter:
       name: flower_dots_red_29
       rect:
         serializedVersion: 2
-        x: 346
-        y: 207
-        width: 28
-        height: 28
+        x: 155
+        y: 46
+        width: 7
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -878,10 +878,10 @@ TextureImporter:
       name: flower_dots_red_30
       rect:
         serializedVersion: 2
-        x: 598
-        y: 221
-        width: 28
-        height: 28
+        x: 68
+        y: 40
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -900,10 +900,10 @@ TextureImporter:
       name: flower_dots_red_31
       rect:
         serializedVersion: 2
-        x: 382
-        y: 151
-        width: 29
-        height: 28
+        x: 143
+        y: 32
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -922,10 +922,10 @@ TextureImporter:
       name: flower_dots_red_32
       rect:
         serializedVersion: 2
-        x: 504
-        y: 158
-        width: 29
-        height: 29
+        x: 75
+        y: 29
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -944,10 +944,10 @@ TextureImporter:
       name: flower_dots_red_33
       rect:
         serializedVersion: 2
-        x: 719
-        y: 167
-        width: 29
-        height: 29
+        x: 100
+        y: 31
+        width: 8
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -966,10 +966,10 @@ TextureImporter:
       name: flower_dots_red_34
       rect:
         serializedVersion: 2
-        x: 525
-        y: 116
-        width: 28
-        height: 28
+        x: 104
+        y: 22
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

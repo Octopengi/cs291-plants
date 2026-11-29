@@ -1,14 +1,26 @@
 using System.Collections.Generic;
 using UnityEngine;
 using Newtonsoft.Json.Linq;
+using Newtonsoft.Json.Converters;
 using Unity.VisualScripting;
 
 public class NuBloom : AbstractFlower
 {
-    [Header("Phenotypes")]
-    string leafShape; string height;
-    string placement; string color;
-    string spots;
+    [Header("Debug Values")]
+    [SerializeField] bool useProvidedAlleles = false;
+
+    //For if an instance is created and the value of useProvidedAlleles needs to be changed
+    public void UseProvidedAlleles(bool u)
+    {
+        useProvidedAlleles = u;
+    }
+
+    [Header("Alleles - For Debugging")]
+    [SerializeField] string shape;
+    [SerializeField] string height;
+    [SerializeField] string place;
+    [SerializeField] string color;
+    [SerializeField] string spots;
 
     [Header("Objects")]
     [SerializeField] GameObject[] flowers;
@@ -26,22 +38,21 @@ public class NuBloom : AbstractFlower
 
     int totalChroms = 4;
 
-    //Honestly don't know why I attempted a dictionary version because it wouldn't structurally be different
-    //This also reminds me that I have a lot of code clean up to do after the
-    //phenotype functions are all finished
-
     void Awake() {
         speciesName = "NuBloom";
         chroms = new Chromosome[totalChroms, 2];
         //FOR STRUCTURAL CONSISTENCY + TO CUT DOWN LOOKUP TIMES
         //Always set 0:Color > 1:Height > 1:Shape > 2:Place > 3:Spots
-        SetChromosome(0, "Color", "B", "W");
-        SetChromosome(1, "Height", "t", "t");
-        SetChromosome(1, "Shape", "l", "l");
-        SetChromosome(2, "Place", "A", "a");
-        SetChromosome(3, "Spots", "S", "S");
-        //PrintGenes();
-        DeterminePhenotypes();
+        if (useProvidedAlleles)
+        {
+            SetChromosome(0, "Color", color[0].ToString(), color[1].ToString());
+            SetChromosome(1, "Height", height[0].ToString(), height[1].ToString());
+            SetChromosome(1, "Shape", shape[0].ToString(), shape[1].ToString());
+            SetChromosome(2, "Place", place[0].ToString(), place[1].ToString());
+            SetChromosome(3, "Spots", spots[0].ToString(), spots[1].ToString());
+            //PrintGenes();
+            DeterminePhenotypes();
+        }
     }
     //This function handles getting every phenotype determined
     protected override void DeterminePhenotypes() {
@@ -73,10 +84,12 @@ public class NuBloom : AbstractFlower
         }
     }
     //YET TO IMPLEMENT
-    protected override Gamete ProduceGametes() {
+    //Returns an array of gametes
+    protected override Gamete[] ProduceGametes() {
+        
         throw new System.NotImplementedException();
     }
-    
+    //The next five functions here are for determining phenotypes
     void DetermineColor(string a1, string a2, string r) {
         Color c = new Color(0,0,0,0);
 
@@ -128,45 +141,45 @@ public class NuBloom : AbstractFlower
         {
             stem.GetComponent<SpriteRenderer>().sprite = stemSpr[0];
             //HEAD FLOWER
-            flowers[0].transform.position = new Vector3(0.084f, 1.321f, 0);
-            flowers[0].transform.localScale = new Vector3(0.75f, 0.75f, 0.75f);
+            flowers[0].transform.localPosition = new Vector3(0, 1.644f,0);
+            flowers[0].transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
             //STEM TOP FLOWER
-            flowers[1].transform.position = new Vector3(-0.575f, 0.384f, 0);
-            flowers[1].transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
+            flowers[1].transform.localPosition = new Vector3(-0.32f, 0.63f, 0);
+            flowers[1].transform.localScale = new Vector3(0.4f, 0.4f, 0.4f);
             //STEM MIDDLE FLOWER
-            flowers[2].transform.position = new Vector3(-0.017f, -0.571f, 0);
-            flowers[2].transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
+            flowers[2].transform.localPosition = new Vector3(0.36f, -0.23f, 0);
+            flowers[2].transform.localScale = new Vector3(0.4f, 0.4f, 0.4f);
             //STEM BOTTOM FLOWER
-            flowers[2].transform.position = new Vector3(-0.017f, -0.571f, 0);
-            flowers[2].transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
+            flowers[3].transform.localPosition = new Vector3(-0.36f, -1.12f, 0);
+            flowers[3].transform.localScale = new Vector3(0.4f, 0.4f, 0.4f);
             //STEM TOP LEAF
-            leaves[0].transform.position = new Vector3(-0.213f, -0.029f, 0);
+            leaves[0].transform.localPosition = new Vector3(0.04f, 0.42f, 0);
             leaves[0].transform.localScale = new Vector3(1, 1, 1);
             //STEM MIDDLE LEAF
-            leaves[1].transform.position = new Vector3(-0.407f, -0.987f, 0);
+            leaves[1].transform.localPosition = new Vector3(0, -0.43f, 0);
             leaves[1].transform.localScale = new Vector3(1, 1, 1);
             //STEM BOTTOM LEAF
-            leaves[2].transform.position = new Vector3(-0.029f, -1.944f, 0);
+            leaves[2].transform.localPosition = new Vector3(-0.04f, -1.38f, 0);
             leaves[2].transform.localScale = new Vector3(1, 1, 1);
         } else
         {
             stem.GetComponent<SpriteRenderer>().sprite = stemSpr[1];
             //HEAD FLOWER
-            flowers[0].transform.position = new Vector3(0.078f, -0.048f, 0);
-            flowers[0].transform.localScale = new Vector3(0.65f, 0.65f, 0.65f);
+            flowers[0].transform.localPosition = new Vector3(0, 0.33f, 0);
+            flowers[0].transform.localScale = new Vector3(0.4f, 0.4f, 0.4f);
             //STEM TOP FLOWER
-            flowers[1].transform.position = new Vector3(-0.456f, -0.697f, 0);
-            flowers[1].transform.localScale = new Vector3(0.45f, 0.45f, 0.45f);
+            flowers[1].transform.localPosition = new Vector3(-0.23f, -0.53f, 0);
+            flowers[1].transform.localScale = new Vector3(0.3f, 0.3f, 0.3f);
             //STEM MIDDLE FLOWER
-            flowers[2].transform.position = new Vector3(0.021f, -1.558f, 0);
+            flowers[2].transform.localPosition = new Vector3(0.27f, -1.24f, 0);
             flowers[2].transform.localScale = new Vector3(0.3f, 0.3f, 0.3f);
             //STEM BOTTOM FLOWER
             flowers[3].SetActive(false);
             //STEM TOP LEAF
-            leaves[0].transform.position = new Vector3(-0.162f, -1.28f, 0);
+            leaves[0].transform.localPosition = new Vector3(0.04f, -0.77f, 0);
             leaves[0].transform.localScale = new Vector3(0.75f, 0.75f, 0.75f);
             //STEM MIDDLE LEAF
-            leaves[1].transform.position = new Vector3(-0.2f, -1.94f, 0);
+            leaves[1].transform.localPosition = new Vector3(-0.02f, -1.44f, 0);
             leaves[1].transform.localScale = new Vector3(0.75f, 0.75f, 0.75f);
             //STEM BOTTOM LEAF
             leaves[2].SetActive(false);
@@ -191,10 +204,7 @@ public class NuBloom : AbstractFlower
             }
         }
     }
-    //After the height function is finished, this Place function needs to be adjusted so that it doesn't touch
-    //The flower objects that have been turned off due to height adjustment.
-    //Alternatively, we can have Place called first so the flowers set as active / inactive by the height
-    //function are final
+    
     void DeterminePlace(string a1, string a2, string r)
     {
         if (r.Equals("Dom") || (r.Equals("Rec") && a2.Equals("A")))
@@ -228,6 +238,20 @@ public class NuBloom : AbstractFlower
         chroms[id, 1].SetGene(gen, a2);
     }
     
+    public void SetChromosome(Chromosome nc1, Chromosome nc2)
+    {
+        if (nc1.ChromID > totalChroms-1 || nc2.ChromID > totalChroms-1)
+        {
+            Debug.Log("Tried setting chromosome id out of range"); return;
+        }
+        if (nc1.ChromID != nc2.ChromID)
+        {
+            Debug.Log("Chromosome ID Mismatch"); return;
+        }
+        int id = nc1.ChromID;
+        chroms[id, 0] = nc1; chroms[id, 1] = nc2;
+    }
+
     public void PrintGenes()
     {
         string line = "+++++\n";
