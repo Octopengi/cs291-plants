@@ -12,7 +12,7 @@ public class Gene
 
     public string Allele {
         get {return allele;}
-        set {Debug.Log("Please use the SetGenotype function");}
+        set {Debug.Log("Please use the SetAllele function");}
     }
 
     public void SetGenotype(string gen)
@@ -25,7 +25,6 @@ public class Gene
         allele = a;
     }
     //Creates a duplicate object of the gene
-    //I don't think this function will be needed, but I'll leave it just in case
     public Gene Replicate()
     {
         var ng = new Gene();

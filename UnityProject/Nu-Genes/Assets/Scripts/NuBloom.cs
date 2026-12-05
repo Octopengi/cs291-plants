@@ -36,9 +36,8 @@ public class NuBloom : AbstractFlower
     [SerializeField] Color nbWhite;
     [SerializeField] Color nbBlue;
 
-    int totalChroms = 4;
-
     void Awake() {
+        totalChroms = 4;
         speciesName = "NuBloom";
         chroms = new Chromosome[totalChroms, 2];
         //FOR STRUCTURAL CONSISTENCY + TO CUT DOWN LOOKUP TIMES
@@ -54,6 +53,27 @@ public class NuBloom : AbstractFlower
             DeterminePhenotypes();
         }
     }
+    //Probably won't be used
+    public NuBloom(bool upa)
+    {
+        useProvidedAlleles = upa;
+        totalChroms = 4;
+        speciesName = "NuBloom";
+        chroms = new Chromosome[totalChroms, 2];
+        //FOR STRUCTURAL CONSISTENCY + TO CUT DOWN LOOKUP TIMES
+        //Always set 0:Color > 1:Height > 1:Shape > 2:Place > 3:Spots
+        if (useProvidedAlleles)
+        {
+            SetChromosome(0, "Color", color[0].ToString(), color[1].ToString());
+            SetChromosome(1, "Height", height[0].ToString(), height[1].ToString());
+            SetChromosome(1, "Shape", shape[0].ToString(), shape[1].ToString());
+            SetChromosome(2, "Place", place[0].ToString(), place[1].ToString());
+            SetChromosome(3, "Spots", spots[0].ToString(), spots[1].ToString());
+            //PrintGenes();
+            DeterminePhenotypes();
+        }
+    }
+
     //This function handles getting every phenotype determined
     protected override void DeterminePhenotypes() {
         DeterminePhenotype(2, "Place");
@@ -83,12 +103,46 @@ public class NuBloom : AbstractFlower
             case "Height": DetermineHeight(a1, a2, r); break;
         }
     }
-    //YET TO IMPLEMENT
     //Returns an array of gametes
-    protected override Gamete[] ProduceGametes() {
-        
-        throw new System.NotImplementedException();
+    public override Gamete[] ProduceGametes() {
+        // Creates an array of new Gametes
+        Gamete[] gametes = new Gamete[4]{new Gamete(), new Gamete(), new Gamete(), new Gamete()};
+        //For each chromosome pair that this flower has
+        for (int i = 0; i < totalChroms; i++)
+        {
+            //Create replicates of the chromosomes in that pair, to be passed to the gametes
+            Chromosome[] replicates = new Chromosome[4]{
+                chroms[i, 0].Replicate(), chroms[i, 0].Replicate(),
+                chroms[i, 1].Replicate(), chroms[i, 1].Replicate()
+            };
+            //Simulate recombination on the chrommosomes at indexes 1 and 2
+            replicates[1].Recombine(replicates[2]);
+            //Shuffles the array of replicate Chromosomes, to allow each gamete to get exactly one random chromosome
+            for (int x = 0; x < replicates.Length; x++) {
+                int ind = Random.Range(0, replicates.Length);
+                Chromosome temp = replicates[ind];
+                replicates[ind] = replicates[x]; replicates[x] = temp;
+            }
+            //Passes the chromosomes to the gametes
+            for (int x = 0; x < gametes.Length; x++) {
+                gametes[x].AddChromosome(replicates[x]);
+            }
+        }
+        //Returns the four gametes produced.
+        return gametes;
     }
+    //Passes two gametes to the flower to set chromosomes from those gametes
+    //This function should only be called in crossbreeding
+    public override void SetChromosomesFromGametes(Gamete g1, Gamete g2)
+    {
+        for (int i = 0; i < totalChroms; i++)
+        {
+            SetChromosome(g1.GetChromosome(i), g2.GetChromosome(i));
+        }
+
+        DeterminePhenotypes();
+    }
+
     //The next five functions here are for determining phenotypes
     void DetermineColor(string a1, string a2, string r) {
         Color c = new Color(0,0,0,0);
