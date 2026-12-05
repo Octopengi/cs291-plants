@@ -3,6 +3,7 @@ using UnityEngine;
 using Newtonsoft.Json.Linq;
 using Newtonsoft.Json.Converters;
 using Unity.VisualScripting;
+using TMPro;
 
 public class NuBloom : AbstractFlower
 {
@@ -26,6 +27,7 @@ public class NuBloom : AbstractFlower
     [SerializeField] GameObject[] flowers;
     [SerializeField] GameObject[] leaves;
     [SerializeField] GameObject stem;
+    [SerializeField] Transform label;
     
     [Header("Sprites")]
     [SerializeField] Sprite[] leafSpr;
@@ -81,6 +83,7 @@ public class NuBloom : AbstractFlower
         DeterminePhenotype(1, "Shape");
         DeterminePhenotype(0, "Color");
         DeterminePhenotype(3, "Spots");
+        UpdateLabel();
     }
     //This function determines exactly one phenotype based on arguments
     protected override void DeterminePhenotype(int id, string g)
@@ -171,6 +174,8 @@ public class NuBloom : AbstractFlower
                 s.color = c;
             }
         }
+
+        color = a1 + a2;
     }
 
     void DetermineSpots(string a1, string a2, string r)
@@ -187,6 +192,8 @@ public class NuBloom : AbstractFlower
                 if (a1.Equals("R") || a2.Equals("R")) rSpots.gameObject.SetActive(true);
             }
         }
+
+        spots = a1+a2;
     }
     
     void DetermineHeight(string a1, string a2, string r)
@@ -238,6 +245,7 @@ public class NuBloom : AbstractFlower
             //STEM BOTTOM LEAF
             leaves[2].SetActive(false);
         }
+        height = a1+a2;
     }
 
     void DetermineShape(string a1, string a2, string r)
@@ -257,6 +265,7 @@ public class NuBloom : AbstractFlower
                 leaves[i].gameObject.GetComponent<SpriteRenderer>().sprite = leafSpr[1];
             }
         }
+        shape = a1+a2;
     }
     
     void DeterminePlace(string a1, string a2, string r)
@@ -274,6 +283,7 @@ public class NuBloom : AbstractFlower
                 flowers[i].gameObject.SetActive(false);
             }
         }
+        place = a1+a2;
     }
 
     void SetChromosome(int id, string gen, string a1, string a2)
@@ -324,5 +334,15 @@ public class NuBloom : AbstractFlower
             line += "\n";
         }
         Debug.Log(line);
+    }
+
+    void UpdateLabel() {
+        var txt = label.GetComponent<TMP_Text>();
+        txt.text = "";
+        txt.text += "0|COL:" + color + "\n";
+        txt.text += "1|H:" + height + "\n";
+        txt.text += "1|SHP:" + shape + "\n";
+        txt.text += "2|PLC:" + place + "\n";
+        txt.text += "3|SPT:" + spots;
     }
 }
