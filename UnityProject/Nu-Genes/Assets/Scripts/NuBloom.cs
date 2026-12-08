@@ -28,6 +28,7 @@ public class NuBloom : AbstractFlower
     [SerializeField] GameObject[] leaves;
     [SerializeField] GameObject stem;
     [SerializeField] Transform label;
+    [SerializeField] GameObject labelBacking;
     
     [Header("Sprites")]
     [SerializeField] Sprite[] leafSpr;
@@ -42,6 +43,7 @@ public class NuBloom : AbstractFlower
         totalChroms = 4;
         speciesName = "NuBloom";
         chroms = new Chromosome[totalChroms, 2];
+        labelBacking.SetActive(false);
         //FOR STRUCTURAL CONSISTENCY + TO CUT DOWN LOOKUP TIMES
         //Always set 0:Color > 1:Height > 1:Shape > 2:Place > 3:Spots
         if (useProvidedAlleles)
@@ -314,6 +316,27 @@ public class NuBloom : AbstractFlower
         }
         int id = nc1.ChromID;
         chroms[id, 0] = nc1; chroms[id, 1] = nc2;
+    }
+
+    public void SetChromosome(string gen, string a1, string a2)
+    {
+        int id;
+        switch (gen)
+        {
+            case "Color": id = 0; break;
+            case "Height": id = 1; break;
+            case "Shape": id = 1; break;
+            case "Place": id = 2; break;
+            case "Spots": id = 3; break;
+            default: Debug.Log("What did you do...."); id = 69; break;
+        }
+        SetChromosome(id, gen, a1, a2);
+        DeterminePhenotypes();
+    }
+
+    public void ToggleLabelBacking(bool tog)
+    {
+        labelBacking.SetActive(tog);
     }
 
     public void PrintGenes()
