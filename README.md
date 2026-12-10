@@ -28,7 +28,6 @@ Donations page
 ## MVP Features (Minimum Viable Product)
 - One and two trait crosses (Determines how many letters are used to represent a trait | two-trait crosses represent allelic pairs of traits)
 - Simulate offspring
-- Chi square checks (Determining if two variables have influence over each other)
 
 ## Timeline + Division of Work
 
@@ -76,7 +75,8 @@ Angel Bahamon: Main Web Developer
 Testing with biology professors
 
 ## Scalability
-TBD
+- Chi square checks (Determining if two variables have influence over each other)
+- - This is a feature that we would like to implement into this project later in the future
 
 ## Sources and References
 - OpenStax.org | Textbook Resources on Gene Inheritance

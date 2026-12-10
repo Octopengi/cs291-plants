@@ -45,8 +45,9 @@ public class FlowerSelect : MonoBehaviour {
         }
         if (Input.GetMouseButtonDown(1))
         {
+            nbScript.ToggleLabelBacking(false);
             selected = null; nbScript = null;
-            genePanel.SetActive(false); nbScript.ToggleLabelBacking(false);
+            genePanel.SetActive(false); 
         }
     }
 

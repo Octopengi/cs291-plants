@@ -57,7 +57,8 @@ public class NuBloom : AbstractFlower
             DeterminePhenotypes();
         }
     }
-    //Probably won't be used
+    //A constructor that should only be used if an instantiated flower object should use its default alleles
+    //Likely won't be needed, but will be kept here because y'nevah know
     public NuBloom(bool upa)
     {
         useProvidedAlleles = upa;
@@ -87,18 +88,21 @@ public class NuBloom : AbstractFlower
         DeterminePhenotype(3, "Spots");
         UpdateLabel();
     }
+    
     //This function determines exactly one phenotype based on arguments
     protected override void DeterminePhenotype(int id, string g)
     {
+        //Puts the two alleles into temporary variables for easier access
         string a1 = chroms[id, 0].GetGene(g).Allele;
         string a2 = chroms[id, 1].GetGene(g).Allele;
-
+        //Loads the JSON file of allele relations, for appropriate gene
         var json = Resources.Load<TextAsset>(speciesName + "_" + g);
         var data = JObject.Parse(json.text);
         var a1id = (int)data[g][a1]; var a2id = (int)data[g][a2];
-
+        //After the JSON is loaded and parsed, the label of the relation is put into a variable
         string r = data["Relation"][a1id][a2id].ToString();
-
+        //Depending on the gene (g) being checked, calls that corresponding function,
+        // passing the alleles and relation as arguments
         switch(g)
         {
             case "Place": DeterminePlace(a1, a2, r); break;
@@ -108,6 +112,7 @@ public class NuBloom : AbstractFlower
             case "Height": DetermineHeight(a1, a2, r); break;
         }
     }
+
     //Returns an array of gametes
     public override Gamete[] ProduceGametes() {
         // Creates an array of new Gametes
