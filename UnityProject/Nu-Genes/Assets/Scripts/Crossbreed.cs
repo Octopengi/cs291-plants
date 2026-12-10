@@ -16,6 +16,10 @@ public class Crossbreed : MonoBehaviour
     [SerializeField] GameObject[] parentSet4;
     [SerializeField] GameObject[] parentSet5;
 
+    [Header("Testing Two Parents with More Offspring")]
+    [SerializeField] GameObject[] parentSet1A;
+    [SerializeField] GameObject[] offspringSet1A;
+
     [SerializeField] bool replaceParentsAfterBreeding = false;
 
     void Awake() {
@@ -55,6 +59,9 @@ public class Crossbreed : MonoBehaviour
             CrossbreedNB(parentSet2, parentSet3);
             CrossbreedNB(parentSet3, parentSet4);
             CrossbreedNB(parentSet4, parentSet5);
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha0)) {
+            CrossbreedNB(parentSet1A, offspringSet1A);
         }
     }
 
