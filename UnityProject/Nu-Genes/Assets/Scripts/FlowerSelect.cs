@@ -14,11 +14,16 @@ public class FlowerSelect : MonoBehaviour {
     [SerializeField] TMP_Dropdown allele2Dropdown;
     [SerializeField] Button enter;
     [SerializeField] GameObject genePanel;
+    [SerializeField] GameObject camObj;
+    [SerializeField] GameObject[] camSpots;
+
+    int currCamSpot = 0;
 
     void Start() {
         crossbreed = Crossbreed.instance;
         List<string> egg = new List<string>(){};
         genePanel.SetActive(false);
+        camObj.transform.position = camSpots[0].transform.position;
     }
 
     void Update() {
@@ -49,6 +54,16 @@ public class FlowerSelect : MonoBehaviour {
                 nbScript.ToggleLabelBacking(false);
                 selected = null; nbScript = null;
                 genePanel.SetActive(false); 
+            }
+        }
+        if (Input.GetKeyDown(KeyCode.LeftArrow)) {
+            if (currCamSpot > 0) {
+                currCamSpot--; camObj.transform.position = camSpots[currCamSpot].transform.position;
+            }
+        }
+        if (Input.GetKeyDown(KeyCode.RightArrow)) {
+            if (currCamSpot < camSpots.Length - 1) {
+                currCamSpot++; camObj.transform.position = camSpots[currCamSpot].transform.position;
             }
         }
     }
